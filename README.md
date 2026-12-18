@@ -1,18 +1,18 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512DA8,100:00D9FF&height=220&section=header&text=Mohd%20Amaan%20Abrar&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building.%20Learning.%20Innovating.&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512DA8,100:00D9FF&height=220&section=header&text=Mohd%20Amaan%20Abrar&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building.%20Learning.%20Innovating.&descAlignY=60&descSize=18" alt="Profile Banner"/>
 
 <a href="https://github.com/engamaan02-arch">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Amaan;CSE+Student+%7C+AI+%26+ML;Python+Developer+in+Progress;Open+Source+Contributor;Aspiring+GSoC+2027+Contributor;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Amaan;CSE+Student+%7C+AI+%26+ML;Python+Developer+in+Progress;Open+Source+Contributor;Aspiring+GSoC+2027+Contributor;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=engamaan02-arch&label=PROFILE+VIEWS&color=00b8d4&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=engamaan02-arch&label=PROFILE+VIEWS&color=00b8d4&style=for-the-badge" alt="Profile Views"/>
 
 <a href="https://github.com/engamaan02-arch?tab=followers">
-<img src="https://img.shields.io/github/followers/engamaan02-arch?style=for-the-badge&color=512DA8&labelColor=0D1117&logo=github"/>
+  <img src="https://img.shields.io/github/followers/engamaan02-arch?style=for-the-badge&color=512DA8&labelColor=0D1117&logo=github" alt="Followers"/>
 </a>
 
 </div>
@@ -43,15 +43,15 @@
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,c,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,js&theme=dark" alt="Programming Languages"/>
 
 ### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web Development"/>
 
 ### Tools & Development Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,bash,apple&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,bash,apple&theme=dark" alt="Development Tools"/>
 
 </div>
 
@@ -71,17 +71,21 @@
 
 ### 📚 Learning in Public
 
+<div align="center">
+
 <a href="https://github.com/engamaan02-arch/python_learning">
-<img src="https://img.shields.io/badge/Python-Learning%20Journey-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-Learning%20Journey-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 </a>
 
 <a href="https://github.com/engamaan02-arch/web_Development_learning">
-<img src="https://img.shields.io/badge/Web-Development-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Web-Development-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Web Development"/>
 </a>
 
 <a href="https://github.com/engamaan02-arch/java-script">
-<img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </a>
+
+</div>
 
 ---
 
@@ -91,7 +95,7 @@
 - 🏅 **GalexCode Hackathon** — Grand Finale Top 5 finalist.
 - 💡 **Smart India Hackathon 2026** — Qualified for the internal hackathon round.
 - 🌍 **Open Source** — Merged contribution to MusicBrainz Picard.
-- 👨‍💻 **Yojana Mitra** — Led the team, contributed to AI workflow development, feature implementation, testing and project presentation.
+- 👨‍💻 **Yojana Mitra** — Led the team and contributed to AI workflow development, feature implementation, testing and project presentation.
 
 ---
 
@@ -100,7 +104,7 @@
 <div align="center">
 
 <a href="https://github.com/metabrainz/picard">
-<img src="https://img.shields.io/badge/MusicBrainz-Picard-BA478F?style=for-the-badge&logo=musicbrainz&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MusicBrainz-Picard-BA478F?style=for-the-badge&logo=musicbrainz&logoColor=white" alt="MusicBrainz Picard"/>
 </a>
 
 </div>
@@ -115,13 +119,13 @@ My current focus is understanding real-world codebases, contributing to projects
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=engamaan02-arch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=BB86FC&text_color=FFFFFF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=engamaan02-arch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=BB86FC&text_color=FFFFFF" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=engamaan02-arch&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=BB86FC&currStreakLabel=00D9FF"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=engamaan02-arch&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=BB86FC&currStreakLabel=00D9FF" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engamaan02-arch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engamaan02-arch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" alt="Top Languages"/>
 
 </div>
 
@@ -131,12 +135,15 @@ My current focus is understanding real-world codebases, contributing to projects
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=engamaan02-arch&bg_color=0d1117&color=00d9ff&line=bb86fc&point=ffffff&area=true&hide_border=true"/>
+<a href="https://github.com/engamaan02-arch">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=engamaan02-arch&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+</a>
 
 </div>
 
 ---
 
+<!--
 ## 🐍 Watch My Contributions Get Eaten
 
 <div align="center">
@@ -144,12 +151,13 @@ My current focus is understanding real-world codebases, contributing to projects
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
 ---
+-->
 
 ## 🎯 Current Mission
 
@@ -177,11 +185,11 @@ print(amaan.mindset())
 <div align="center">
 
 <a href="https://github.com/engamaan02-arch">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.instagram.com/built_with_amaan/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <br/><br/>
@@ -200,6 +208,6 @@ print(amaan.mindset())
 
 **Thanks for visiting my profile!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512DA8,100:00D9FF&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512DA8,100:00D9FF&height=120&section=footer" alt="Footer"/>
 
 </div>
