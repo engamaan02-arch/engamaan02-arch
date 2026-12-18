@@ -131,13 +131,6 @@ My current focus is understanding real-world codebases, contributing to projects
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/00D9FF/engamaan02-arch" alt="GitHub Contributions" width="95%"/>
-
-</div>
 
 ---
 
