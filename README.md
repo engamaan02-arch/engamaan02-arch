@@ -141,6 +141,21 @@ My current focus is understanding real-world codebases, contributing to projects
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/engamaan02-arch/engamaan02-arch/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+
 <!--
 ## 🐍 Watch My Contributions Get Eaten
 
