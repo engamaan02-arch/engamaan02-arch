@@ -24,7 +24,6 @@
 <img align="right" alt="Coding" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 - 🎓 B.Tech CSE — Artificial Intelligence & Machine Learning
-- 🏫 Dr. D. Y. Patil University, Pune
 - 💻 Passionate about software development and AI
 - 🐍 Currently strengthening Python, OOP and problem-solving
 - 🌱 Exploring DSA, Web Development and Open Source
