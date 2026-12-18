@@ -135,9 +135,7 @@ My current focus is understanding real-world codebases, contributing to projects
 
 <div align="center">
 
-<a href="https://github.com/engamaan02-arch">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=engamaan02-arch&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
-</a>
+<img src="https://ghchart.rshah.org/00D9FF/engamaan02-arch" alt="GitHub Contributions" width="95%"/>
 
 </div>
 
