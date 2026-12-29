@@ -46,37 +46,26 @@ I enjoy building applications, exploring new technologies, solving real-world pr
 
 ---
 
-## Milestones
+## Highlights
 
-- **GalexCode Hackathon** — Grand Finale Top 5 finalist.
-- **Open Source** — Merged contributions to MusicBrainz Picard.
-- **GSoC 2027** — Selected among the Top 5 students for my college's preparation batch.
-- **Smart India Hackathon 2026** — Internal round qualification.
-- **Yojana Mitra** — Team leadership and AI workflow development.
+🏆 GalexCode Top 5 · GSoC 2027 Preparation Batch  
+🌍 MusicBrainz Picard Contributor · SIH 2026
 
----
+**Projects**
 
-## Projects
-
-[Orbit](https://github.com/engamaan02-arch/orbit-Ai-personalized-mentor-) · [OffCampus](https://github.com/engamaan02-arch/off-campus) · [Campus Connect](https://github.com/engamaan02-arch/campus-connect) · Yojana Mitra · MetraCheck
-
-[Explore all repositories →](https://github.com/engamaan02-arch?tab=repositories)
+[Orbit](https://github.com/engamaan02-arch/orbit-Ai-personalized-mentor-) · [OffCampus](https://github.com/engamaan02-arch/off-campus) · [Campus Connect](https://github.com/engamaan02-arch/campus-connect) · [View All](https://github.com/engamaan02-arch?tab=repositories)
 
 ---
 
 <div align="center">
 
-### Let's Connect
+*Always curious. Always building.*
 
-<a href="https://github.com/engamaan02-arch">
-<img src="https://img.shields.io/badge/GitHub-141B26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+[Instagram](https://www.instagram.com/built_with_amaan/) · Open to collaborations
 
-<a href="https://www.instagram.com/built_with_amaan/">
-<img src="https://img.shields.io/badge/Instagram-141B26?style=for-the-badge&logo=instagram&logoColor=B5ADFF" alt="Instagram"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=engamaan02-arch&color=6963a8&style=flat-square&label=PROFILE+VIEWS"/>
 
-<br/><br/>
+</div>
 
 Open to internships, collaborations and open-source opportunities.
 
